@@ -1,0 +1,78 @@
+{
+  "sensors": [
+    {
+      "sensor_id": "temp-001",
+      "type": "temperature",
+      "location": "Building A - Floor 1",
+      "readings": [
+        {
+          "timestamp": "2024-01-15T08:00:00",
+          "value": 22.5,
+          "unit": "celsius",
+          "status": "normal"
+        },
+        {
+          "timestamp": "2024-01-15T09:00:00",
+          "value": 23.1,
+          "unit": "celsius",
+          "status": "normal"
+        },
+        {
+          "timestamp": "2024-01-15T10:00:00",
+          "value": 24.8,
+          "unit": "celsius",
+          "status": "warning"
+        }
+      ],
+      "metadata": {
+        "manufacturer": "SensorCo",
+        "model": "TC-2000",
+        "installed_date": "2023-06-15",
+        "calibration_date": "2024-01-01"
+      }
+    },
+    {
+      "sensor_id": "hum-001",
+      "type": "humidity",
+      "location": "Building A - Floor 1",
+      "readings": [
+        {
+          "timestamp": "2024-01-15T08:00:00",
+          "value": 45.2,
+          "unit": "percent",
+          "status": "normal"
+        },
+        {
+          "timestamp": "2024-01-15T09:00:00",
+          "value": 47.8,
+          "unit": "percent",
+          "status": "normal"
+        }
+      ],
+      "metadata": {
+        "manufacturer": "SensorCo",
+        "model": "HU-3000",
+        "installed_date": "2023-06-15"
+      }
+    },
+    {
+      "sensor_id": "temp-002",
+      "type": "temperature",
+      "location": "Building B - Floor 2",
+      "readings": [
+        {
+          "timestamp": "2024-01-15T08:00:00",
+          "value": 21.0,
+          "unit": "celsius",
+          "status": "normal"
+        }
+      ],
+      "metadata": {
+        "manufacturer": "TempTech",
+        "model": "TT-100",
+        "installed_date": "2023-08-20",
+        "calibration_date": "2024-01-10"
+      }
+    }
+  ]
+}

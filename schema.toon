@@ -1,0 +1,111 @@
+type Type0 {
+  document_type: String  // enum: [research_paper]
+  metadata: Type0_Metadata
+  content: String  // enum: [LIST_TYPE]
+  content: Type0_Content
+}
+
+type Type0_Content {
+  page: Int
+  type: String  // enum: [research_paper]
+  title: String  // enum: [Monotonicity-Constrained Graph Neural Networks]
+  authors: String  // enum: [LIST_TYPE]
+  abstract: String?
+  sections: String  // enum: [LIST_TYPE]
+  title: String  // enum: [Intrusion Detection]
+  content: String  // enum: [Noel Shaji Mathew∗, Dhruv Dhankher∗, Kushal Srivastava†, Rohan Nithin Rao†, Dr. Padmashree T‡
+∗Department of Computer Science and Engineering, RV College of Engineering, Bengaluru, India
+Email: {noel.cd23 , dhruv.cd23}@rvce.edu.in
+†Department of Computer Science and Engineering, RV College of Engineering, Bengaluru, India
+Email: {kushal.cd23, rohan.cd23}@rvce.edu.in
+‡Department of Computer Science and Engineering, RV College of Engineering, Bengaluru, India
+Email: padmashree@rvce.edu.in
+Abstract—Graph neural networks (GNNs) achieve high ac-
+curacy in network intrusion detection but lack interpretabil-
+ity, limiting deployment in security-critical environments. This
+paper proposes an architecture that integrates monotonicity
+constraints with attention mechanisms to enable inherent model
+transparency. The proposed framework partitions network flow
+features based on domain knowledge of monotonic relationships,
+processes them through specialized graph convolutional branches
+with constrained weights, and employs attention to quantify fea-
+ture and neighbor relevance. On the NF-UNSW-NB15-v3 dataset
+(2.5M flows), the model achieves 0.87 F1-score while producing
+attention-based explanations with zero additional inference cost.
+The monotonicity assumptions are empirically validated across
+attack types, demonstrating strong correlation with domain
+knowledge. Feature analysis reveals retransmission statistics and
+timing deviations as primary attack discriminators, providing
+actionable insights for security analysts. This work demonstrates
+that architectural integration of attention mechanisms enables
+computationally efficient model interpretability for real-time
+intrusion detection systems.
+Keywords—Explainable AI, Graph Neural Networks, Intrusion
+Detection, Attention Mechanisms, Monotonicity Constraints, Net-
+work Security
+I. INTRODUCTION
+Network intrusion detection systems face a fundamental
+trade-off: machine learning models achieve high accuracy but
+operate as black boxes, while traditional rule-based systems
+remain interpretable but fail against novel attacks [1]. This
+opacity prevents deployment in security-critical environments
+where analysts require explanations to validate alerts, prioritize
+incident response, and refine detection strategies [2], [3].
+Graph neural networks (GNNs) model network traffic’s re-
+lational structure effectively, capturing attack propagation pat-
+terns through message-passing over flow graphs [4]. However,
+the aggregation of neighbor information across multiple layers
+obscures the contribution of individual features and network
+relationships to classification decisions. Existing explainability
+approaches fall into two categories: post-hoc methods that
+require expensive recomputation for each explanation [5], [6],
+and gradient-based techniques that suffer from instability and
+fail to provide feature-level insights [7].
+This paper proposes an alternative approach: integrating in-
+terpretability mechanisms directly into the model architecture.
+The contributions are:
+1) Monotonicity-Constrained GNN Architecture: Fea-
+ture partitioning by domain-driven monotonic relation-
+ships with enforced weight constraints demonstrates
+3.7% F1 improvement over unconstrained baselines
+through inductive bias that enhances generalization on
+imbalanced data.
+2) Integrated Attention for Zero-Cost Explainability:
+Attention weights emerge from the forward pass, en-
+abling explanation extraction with zero additional com-
+putational cost (¡0.01ms per sample), addressing the
+critical gap between model performance and operational
+interpretability.
+3) Empirical Validation Framework: Monotonicity as-
+sumptions are validated empirically across attack types,
+demonstrating strong alignment with domain knowledge
+and identifying feature-attack relationships that confirm
+cybersecurity principles.
+Evaluation on 2.5 million NetFlow records shows the model
+achieves competitive detection performance (F1=0.87) while
+producing attention-based explanations that identify retrans-
+mission statistics and timing features as primary attack dis-
+criminators, enabling transparent decision-making for security
+operations.
+II. LITERARY SURVEY
+A. Graph Neural Networks for Intrusion Detection
+Graph-based representations of network traffic have gained
+significant traction in recent years. Zhou et al. [8] demon-
+strated that Graph
+Convolutional Network (GCN)-based
+frameworks capture lateral movement patterns invisible to
+instance-based classifiers, achieving 89% accuracy on NSL-
+KDD. Lo et al. [25] extended graph-based detection to Internet
+
+]
+}
+
+type Type0_Metadata {
+  title: String  // enum: []
+  author: String  // enum: []
+  subject: String  // enum: []
+  creator: String  // enum: [LaTeX with hyperref]
+  producer: String  // enum: [pdfTeX-1.40.27]
+  creation_date: String  // enum: [D:20251116095303Z]
+  total_pages: Int
+}

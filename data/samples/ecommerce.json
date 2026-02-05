@@ -1,0 +1,114 @@
+{
+  "customers": [
+    {
+      "id": 1,
+      "name": "Alice Johnson",
+      "email": "alice@example.com",
+      "phone": "+1-555-0101",
+      "address": {
+        "street": "123 Main St",
+        "city": "New York",
+        "state": "NY",
+        "zip": "10001"
+      },
+      "orders": [
+        {
+          "order_id": 1001,
+          "date": "2024-01-15T10:30:00",
+          "total": 149.99,
+          "status": "delivered",
+          "items": [
+            {
+              "product_id": 501,
+              "name": "Laptop",
+              "quantity": 1,
+              "price": 149.99
+            }
+          ]
+        },
+        {
+          "order_id": 1002,
+          "date": "2024-02-01T14:20:00",
+          "total": 79.99,
+          "status": "shipped",
+          "items": [
+            {
+              "product_id": 502,
+              "name": "Mouse",
+              "quantity": 2,
+              "price": 39.99
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Bob Smith",
+      "email": "bob@example.com",
+      "phone": "+1-555-0102",
+      "address": {
+        "street": "456 Oak Ave",
+        "city": "Los Angeles",
+        "state": "CA",
+        "zip": "90001"
+      },
+      "orders": [
+        {
+          "order_id": 1003,
+          "date": "2024-01-20T09:15:00",
+          "total": 299.99,
+          "status": "delivered",
+          "items": [
+            {
+              "product_id": 503,
+              "name": "Keyboard",
+              "quantity": 1,
+              "price": 299.99
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Charlie Davis",
+      "email": "charlie@example.com",
+      "phone": "+1-555-0103",
+      "address": {
+        "street": "789 Elm St",
+        "city": "Chicago",
+        "state": "IL",
+        "zip": "60601"
+      },
+      "orders": []
+    },
+    {
+      "id": 4,
+      "name": "Diana Prince",
+      "email": "diana@example.com",
+      "address": {
+        "street": "321 Pine Rd",
+        "city": "Seattle",
+        "state": "WA",
+        "zip": "98101"
+      },
+      "orders": [
+        {
+          "order_id": 1004,
+          "date": "2024-02-10T16:45:00",
+          "total": 499.99,
+          "status": "processing",
+          "items": [
+            {
+              "product_id": 504,
+              "name": "Monitor",
+              "quantity": 1,
+              "price": 499.99
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

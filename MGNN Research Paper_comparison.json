@@ -1,0 +1,129 @@
+{
+  "model": "llama3.2:1b",
+  "questions_tested": 5,
+  "results": [
+    {
+      "question": "What is the main topic of this research paper?",
+      "json_response": {
+        "answer": "The main topic of this research paper appears to be \"Explainable Network Intrusion Detection with Graph Neural Networks\" or more specifically, \"Building an Efficient Intrusion Detection System Based on Feature Selection and Ensemble Classifier\". The text within the research paper supports this conclusion.\n\nIn particular, the title mentions that the authors developed a graph neural network (GNN) architecture for intrusion detection that includes features like monotonicity constraints and attention mechanisms. This suggests that the primary focus of the research is on developing an Explainable Network Intrusion Detection system using GNNs.",
+        "time_ms": 16536.7876,
+        "tokens_used": 113,
+        "prompt_tokens": 4096,
+        "prompt_size": 26122
+      },
+      "toon_response": {
+        "answer": "The main topic of this research paper appears to be:\n\n**Network Intrusion Detection and Explanation**\n\nThis topic is related to cybersecurity, specifically intrusion detection systems (IDS), and focuses on developing a graph neural network-based system that can detect network intrusions while providing explanations for its decisions.\n\nHowever, the full text of the paper would likely provide more specific information about the research methodology, results, and conclusions.",
+        "time_ms": 13548.182,
+        "tokens_used": 81,
+        "prompt_tokens": 4096,
+        "prompt_size": 22575
+      },
+      "comparison": {
+        "time_difference_ms": 2988.605599999999,
+        "time_reduction_percent": 18.07,
+        "prompt_size_reduction_percent": 13.58,
+        "token_reduction_percent": 0.0
+      }
+    },
+    {
+      "question": "Who are the authors?",
+      "json_response": {
+        "answer": "The authors of the given JSON data are:\n\n1. A. Khraisat et al.\n2. M. A. Ferrag et al.\n3. European Parliament\n4. Z. Wu et al.\n5. S. M. Lundberg and S. I. Lee\n6. M. Sundararajan et al.\n7. R. R. Selvaraju et al.\n8. X. Zhou et al.\n9. H. Yang et al.\n10. J. Liu et al.\n11. W. Wang et al.\n12. M. T. Ribeiro et al.\n13. F. Zhang et al.\n\nThese are the 13 authors mentioned in the JSON data as being associated with specific research papers or publications.",
+        "time_ms": 17348.7689,
+        "tokens_used": 155,
+        "prompt_tokens": 4096,
+        "prompt_size": 26096
+      },
+      "toon_response": {
+        "answer": "Based on the provided text, I can identify two groups of authors:\n\n1. The first group consists of researchers and experts in the field of computer science and cybersecurity:\n\t* A. Khraisat et al.\n\t* M. A. Ferrag et al.\n\t* F. Zhang et al.\n2. The second group appears to be a list of publications or references, which may include researchers, authors, or experts in specific areas related to graph neural networks and intrusion detection systems:\n\t* P. E. Pope et al.\n\t* Z. Wu et al.\n\nNote that there are also some citations and references at the end of the text, but they appear to be a list of sources used in the research study rather than the authors themselves.",
+        "time_ms": 17344.1006,
+        "tokens_used": 154,
+        "prompt_tokens": 4096,
+        "prompt_size": 22549
+      },
+      "comparison": {
+        "time_difference_ms": 4.668299999997544,
+        "time_reduction_percent": 0.03,
+        "prompt_size_reduction_percent": 13.59,
+        "token_reduction_percent": 0.0
+      }
+    },
+    {
+      "question": "What are the key findings or contributions?",
+      "json_response": {
+        "answer": "The key findings or contributions from this research paper can be summarized as follows:\n\n1. **Graph Neural Network for Network Intrusion Detection**: The authors introduce a graph neural network (GNN) architecture designed specifically for network intrusion detection, incorporating monotonicity constraints and attention mechanisms.\n2. **Domain-Driven Architecture**: The proposed GNN is built on top of domain knowledge to identify retransmission and timing characteristics as the main attack discriminators.\n3. **Attention Mechanisms**: Attention is used to extract relevant information from the input graph nodes, allowing for clear explanations at zero computational cost.\n4. **Monotonicity Constraints**: Monotonicity constraints are applied to enforce a balance between interpretability, accuracy, and efficiency in intrusion detection systems.\n5. **Improved Interpretability**: The proposed architecture provides explanations that can be used for security analysts to understand the decision-making process behind the system's outputs.\n\nOverall, this research paper contributes to the development of more effective and explainable machine learning models in network intrusion detection, focusing on incorporating domain knowledge and attention mechanisms into a graph neural network architecture.",
+        "time_ms": 20825.8732,
+        "tokens_used": 221,
+        "prompt_tokens": 4096,
+        "prompt_size": 26119
+      },
+      "toon_response": {
+        "answer": "Based on the TOON schema:\n\n**To**: The Target Audience (e.g., researchers, developers, security professionals)\n\n**Of**: The Topic (e.g., graph neural networks for network intrusion detection)\n\n**On**: The Specific Contributions or Findings (e.g., the paper's introduction, methodology, results, and conclusions)\n\nHere are the key findings or contributions:\n\n1. **Introduction to a new approach**: The paper introduces a novel architecture for network intrusion detection using graph neural networks with built-in interpretability.\n2. **Graph Neural Network (GNN) Architecture**: The authors propose a GNN-based system that incorporates domain knowledge and attention mechanisms to improve feature extraction and explanation.\n3. **Built-in Interpretability**: The proposed system includes attention mechanisms to explain the decision-making process of the network, making it more interpretable for security professionals.\n4. **Improved Feature Extraction**: The system uses domain knowledge to partition features into different categories, leading to improved performance and generalization.\n5. **Excellent Statistical Validation**: Comprehensive statistical validation across 17 tests confirms the model's exceptional robustness and accuracy.\n6. **Attention Mechanisms as Causal Explainability**: The authors investigate whether attention patterns represent actual causal relationships or just correlations using causal inference techniques.\n7. **Efficient Explanation Generation**: The proposed system provides zero computational cost for generating explanations, making it a valuable tool for security professionals.\n\nOverall, the paper contributes to the field of network intrusion detection by proposing an innovative architecture that combines interpretability with performance improvement and robustness.",
+        "time_ms": 26936.8104,
+        "tokens_used": 308,
+        "prompt_tokens": 4096,
+        "prompt_size": 22572
+      },
+      "comparison": {
+        "time_difference_ms": -6110.937199999997,
+        "time_reduction_percent": -29.34,
+        "prompt_size_reduction_percent": 13.58,
+        "token_reduction_percent": 0.0
+      }
+    },
+    {
+      "question": "Summarize the abstract in one sentence.",
+      "json_response": {
+        "answer": "The abstract of the provided JSON data is:\n\n\"This paper introduced a graph neural network architecture for network intrusion detection with built-in interpretability that combines monotonicity constraints and attention mechanisms, achieving 0.87 F1-score and providing attention-based explanations at zero computational cost by enforcing weight constraints and partitioning features based on domain knowledge.\"",
+        "time_ms": 13728.6525,
+        "tokens_used": 67,
+        "prompt_tokens": 4096,
+        "prompt_size": 26115
+      },
+      "toon_response": {
+        "answer": "This paper proposes a new approach to network intrusion detection by combining graph neural networks with monotonicity constraints and attention mechanisms, achieving an exceptional level of robustness and accuracy.",
+        "time_ms": 12039.4369,
+        "tokens_used": 35,
+        "prompt_tokens": 4096,
+        "prompt_size": 22568
+      },
+      "comparison": {
+        "time_difference_ms": 1689.2155999999995,
+        "time_reduction_percent": 12.3,
+        "prompt_size_reduction_percent": 13.58,
+        "token_reduction_percent": 0.0
+      }
+    },
+    {
+      "question": "What methodology was used in this research?",
+      "json_response": {
+        "answer": "The methodology used in this research appears to be a combination of techniques from multiple fields, including:\n\n1. Deep learning for network intrusion detection\n2. Graph neural networks (GNNs)\n3. Attention mechanisms\n4. Domain-driven constraints (monotonicity and attention)\n\nMore specifically, it seems that the authors employed graph convolutional neural networks (GCNs) with attention mechanisms to analyze network traffic patterns and identify potential security threats.\n\nThe methodology can be broken down into several steps:\n\n1. Data collection: The researchers collected network traffic data from various sources.\n2. Preprocessing: They preprocessed the data by normalizing, feature engineering, and splitting it into training and testing sets.\n3. Model development: The authors developed a GCN-based model with attention mechanisms to analyze network traffic patterns.\n4. Hyperparameter tuning: They tuned the hyperparameters of the GCN-based model using techniques such as grid search or random search.\n5. Experimentation: The researchers performed experiments on various networks and datasets, including CIC-IDS2017 and NSL-KDD.\n\nOverall, the methodology appears to be a multi-faceted approach that combines graph neural networks with attention mechanisms for network intrusion detection.",
+        "time_ms": 23539.7212,
+        "tokens_used": 243,
+        "prompt_tokens": 4096,
+        "prompt_size": 26119
+      },
+      "toon_response": {
+        "answer": "Based on the ToON schema, I will summarize the methodology used in this research:\n\nT - **Theoretical background**: The researchers used a combination of graph theory and machine learning to develop an intrusion detection system with attention mechanisms.\n\nO - **Organizing framework**: The research team organized their work using a hierarchical approach, defining three main components: a feature extractor, a detector, and an explainability mechanism.\n\nN - **Network architecture**: The authors designed a custom network architecture that incorporates monotonicity constraints to improve the efficiency of the intrusion detection system.\n\n**Methodology**:\n\n1. **Feature extraction**: A graph neural network was used to extract features from network data.\n2. **Intrusion detection**: The extracted features were fed into an intrusion detection component to identify potential threats.\n3. **Attention mechanism**: An attention mechanism was used to highlight the most relevant features that contributed to the detection of intrusions.\n4. **Explainability**: The authors implemented a explainable model using attention weights and feature importance scores.\n\nThe research team evaluated their approach using multiple statistical frameworks, including binomial testing, calibration analysis, generalization metrics, and Cohen's h (effect size).",
+        "time_ms": 23046.7084,
+        "tokens_used": 237,
+        "prompt_tokens": 4096,
+        "prompt_size": 22572
+      },
+      "comparison": {
+        "time_difference_ms": 493.0128000000004,
+        "time_reduction_percent": 2.09,
+        "prompt_size_reduction_percent": 13.58,
+        "token_reduction_percent": 0.0
+      }
+    }
+  ],
+  "summary": {
+    "json_total_time_ms": 91979.8034,
+    "toon_total_time_ms": 92915.2383,
+    "json_total_tokens": 20480,
+    "toon_total_tokens": 20480,
+    "average_time_reduction_percent": -1.02,
+    "average_token_reduction_percent": 0.0
+  }
+}
